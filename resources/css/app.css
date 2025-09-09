@@ -1,0 +1,62 @@
+/* resources/css/app.css */
+@import 'bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+
+/* Estilização do botão de logout */
+.dropdown-item button {
+    background: transparent;
+    border: none;
+    padding: 0.25rem 1rem;
+    width: 100%;
+    text-align: left;
+    color: #212529;
+}
+
+.dropdown-item button:hover {
+    background-color: #f8f9fa;
+    color: #0d6efd;
+}
+
+.logo{
+    width: 150px;
+}
+
+.logo img{
+    width: 100%;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.invalid-feedback {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: 0.875em;
+    color: #dc3545;
+}
+
+.gradient-custom-2 {
+/* fallback for old browsers */
+background: #fccb90;
+
+/* Chrome 10-25, Safari 5.1-6 */
+background: -webkit-linear-gradient(to right, #ee7724, #d8363a, #dd3675, #b44593);
+
+/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+background: linear-gradient(to right, #ee7724, #d8363a, #dd3675, #b44593);
+}
+
+@media (min-width: 768px) {
+.gradient-form {
+height: 100vh !important;
+}
+}
+@media (min-width: 769px) {
+.gradient-custom-2 {
+border-top-right-radius: .3rem;
+border-bottom-right-radius: .3rem;
+}
+}
