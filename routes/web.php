@@ -6,6 +6,7 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\TherapistController;
 use App\Http\Controllers\RoomController;
 use App\Http\Controllers\ReservationController;
+use App\Http\Controllers\AgendamentoController;
 
 
 Route::get('/', function () {
@@ -33,6 +34,7 @@ Route::middleware('auth')->group(function () {
     Route::get('reservations/availability', [ReservationController::class, 'getAvailability'])->name('reservations.availability')->middleware('auth');
     Route::get('calendar', [ReservationController::class, 'calendar'])->name('reservations.calendar')->middleware('auth');
     Route::get('reservations/calendar-events', [ReservationController::class, 'getCalendarEvents'])->name('reservations.calendar-events')->middleware('auth');
+    Route::resource('reservations', AgendamentoController::class);
 });
 
 // Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
